@@ -44,7 +44,7 @@ The project focuses on understanding how frontend applications, backend services
 - REST APIs
 
 ### Database
-- [Add your actual database here]
+- POSTgresSQL
 
 ### Development Tools
 - Git and GitHub
@@ -136,16 +136,7 @@ npm run dev
 - Backend development using FastAPI.
 - Frontend and backend integration.
 - Version control and project management using Git and GitHub.
-
-## Future Enhancements
-
-- Role-Based Access Control (RBAC).
-- Employee and department management.
-- Task assignment and approval workflows.
-- Project and resource management.
-- Reporting dashboards and analytics.
-- Inventory and procurement modules.
-- ERP integration concepts inspired by SAP, Oracle, and Microsoft Dynamics.
+  
 
 ## Author
 
@@ -154,7 +145,3 @@ npm run dev
 Mechanical Engineering | IIT Hyderabad
 
 GitHub: [Neel444-create](https://github.com/Neel444-create)
-
----
-
-*TaskFlow is an academic and learning-oriented project designed to demonstrate fundamental ERP concepts through full-stack software development.*
